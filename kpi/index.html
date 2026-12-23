@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck, the pile of numbers, the flag and the small pictures
+  3. Home button   the way back to the start page
+  4. Card 1        100 numbers! Which one matters?
+  5. Card 2        KPI = a number that shows progress
+  6. Card 3        What could be a KPI?
+  7. Card 4        Useful or just nice?
+  8. Card 5        Goal: shorter lines. Best KPI?
+  9. Card 6        KPI = a number that shows progress
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change "Measure" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is a KPI? Find the number that matters in about 30 seconds.">
+  <meta name="theme-color" content="#000000">
+  <title>What is a KPI?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="number-pile">
+      <text class="number-word" x="60" y="352" font-size="42" fill="#fff" transform="rotate(8 60 352)">42</text>
+      <text class="number-word" x="112" y="352" font-size="42" fill="#fff" transform="rotate(-18 112 352)">93</text>
+      <text class="number-word" x="164" y="352" font-size="39" fill="#fff" transform="rotate(-18 164 352)">41</text>
+      <text class="number-word" x="216" y="352" font-size="36" fill="#8b8f9b" transform="rotate(14 216 352)">24</text>
+      <text class="number-word" x="268" y="352" font-size="36" fill="#fff" transform="rotate(-18 268 352)">58</text>
+      <text class="number-word" x="320" y="352" font-size="42" fill="#b9bcc4" transform="rotate(-10 320 352)">41</text>
+      <text class="number-word" x="364" y="352" font-size="39" fill="#b9bcc4" transform="rotate(14 364 352)">45</text>
+      <text class="number-word" x="88" y="312" font-size="36" fill="#b9bcc4" transform="rotate(14 88 312)">19</text>
+      <text class="number-word" x="140" y="312" font-size="36" fill="#b9bcc4" transform="rotate(-18 140 312)">26</text>
+      <text class="number-word" x="256" y="312" font-size="36" fill="#b9bcc4" transform="rotate(-10 256 312)">37</text>
+      <text class="number-word" x="308" y="312" font-size="39" fill="#b9bcc4" transform="rotate(-10 308 312)">50</text>
+      <text class="number-word" x="356" y="312" font-size="36" fill="#b9bcc4" transform="rotate(14 356 312)">98</text>
+      <text class="number-word" x="120" y="272" font-size="39" fill="#8b8f9b" transform="rotate(14 120 272)">12</text>
+      <text class="number-word" x="170" y="272" font-size="36" fill="#8b8f9b" transform="rotate(-18 170 272)">28</text>
+      <text class="number-word" x="220" y="272" font-size="39" fill="#fff" transform="rotate(-18 220 272)">48</text>
+      <text class="number-word" x="270" y="272" font-size="42" fill="#fff" transform="rotate(8 270 272)">96</text>
+      <text class="number-word" x="314" y="272" font-size="36" fill="#8b8f9b" transform="rotate(8 314 272)">49</text>
+      <text class="number-word" x="150" y="232" font-size="39" fill="#8b8f9b" transform="rotate(-10 150 232)">99</text>
+      <text class="number-word" x="200" y="232" font-size="39" fill="#fff" transform="rotate(-10 200 232)">70</text>
+      <text class="number-word" x="250" y="232" font-size="36" fill="#b9bcc4" transform="rotate(8 250 232)">42</text>
+      <text class="number-word" x="290" y="232" font-size="39" fill="#fff" transform="rotate(14 290 232)">12</text>
+      <text class="number-word" x="184" y="194" font-size="39" fill="#fff" transform="rotate(-18 184 194)">58</text>
+      <text class="number-word" x="232" y="194" font-size="39" fill="#fff" transform="rotate(-10 232 194)">15</text>
+    </g>
+    <symbol id="flag" viewBox="0 0 100 100">
+      <path d="M18 8V94" stroke="#c9d1dc" stroke-width="8" stroke-linecap="round"/>
+      <path d="M22 10H92L76 32L92 54H22Z" fill="#ff4438"/>
+    </symbol>
+    <symbol id="fries" viewBox="0 0 100 100">
+      <path d="M24 60L17 22M36 58L33 10M49 58L51 18M61 58L67 8M75 60L84 24" stroke="#ffd91a" stroke-width="12" stroke-linecap="square"/>
+      <path d="M42 58L43 26M57 58L58 30" stroke="#ffb92e" stroke-width="9" stroke-linecap="square"/>
+      <path d="M12 42Q50 66 88 42L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#ff4438"/>
+      <path d="M18 78Q50 88 82 78L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#000" opacity=".17"/>
+    </symbol>
+    <symbol id="pink-hat" viewBox="104 -30 76 72">
+      <path d="M112 38L140 -20L170 34C152 26 130 28 112 38Z" fill="#ff3d7f"/>
+      <path d="M124 14L158 12M132 -4L149 -4" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="140" cy="-19" r="8" fill="#fff"/>
+    </symbol>
+    <symbol id="green-check" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#4fdc6b"/>
+      <path d="M29 52L44 67L72 35" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is a KPI?">
+
+  <section id="card-1" class="box-closed">
+    <h1>100 numbers! Which one&nbsp;matters?</h1>
+    <button id="number-button" class="scene-button" aria-label="Tap the pile of numbers">
+      <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+        <use class="grey-pile" href="#number-pile"/><g class="hidden-number"><text class="number-word" x="200" y="310" font-size="46" fill="#b9bcc4">87</text></g><g class="best-number"><circle cx="204" cy="90" r="66" fill="#ffcf5c" opacity=".2"/><circle cx="204" cy="90" r="50" fill="#ffcf5c" opacity=".35"/><text class="number-word" x="204" y="114" font-size="68" fill="#ffcf5c">87</text></g><g class="hopper"><use href="#duck" x="-14" y="244" width="140" height="137.7"/></g>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap it</p>
+  </section>
+
+  <section id="card-2">
+    <h2>KPI = a number that shows&nbsp;progress</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <path d="M0 356H400" stroke="#5a5e6b" stroke-width="26" stroke-linecap="round"/><path d="M10 356H390" stroke="#fff" stroke-width="5" stroke-dasharray="24 20"/><use href="#flag" x="258" y="184" width="160" height="160"/><text class="number-word" x="336" y="247" font-size="36" fill="#fff">100</text><g class="walking-duck"><use href="#duck" x="0" y="232" width="126" height="123.9"/><g class="first-number"><text class="number-word" x="66" y="216" font-size="68" fill="#ffcf5c">40</text></g><g class="next-number"><text class="number-word" x="66" y="216" font-size="68" fill="#ffcf5c">80</text></g></g>
+    </svg>
+    <button id="measure-button">Measure</button>
+    <p class="quiet" aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>What could be a KPI?</h2>
+    <div class="big-paper">
+      <strong>KPI</strong>
+      <button class="paper-line"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#24262d"/><use href="#fries" x="14" y="14" width="72" height="72"/></svg><b>Fries sold per day</b></button>
+      <button class="paper-line"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#24262d"/><g class="paint-blue"><use href="#duck" x="4" y="36" width="46" height="45.2"/></g><g class="paint-pink"><use href="#duck" x="27" y="36" width="46" height="45.2"/></g><g class="paint-green"><use href="#duck" x="50" y="36" width="46" height="45.2"/></g></svg><b>Waiting time</b></button>
+      <button class="paper-line"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#24262d"/><use href="#duck" x="16" y="16" width="70" height="68.8"/></svg><b>Happy guests</b></button>
+    </div>
+    <p aria-live="polite">Tap the lines</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Useful or just nice?</h2>
+    <svg class="scene" viewBox="10 20 620 386" aria-hidden="true">
+      <use href="#duck" x="20" y="196" width="204" height="200.6"/><g class="start-part"><rect x="280" y="150" width="310" height="217" rx="22" fill="#fff"/><text class="number-word" x="435.0" y="304.0" font-size="130">?</text></g><g class="useful-part"><rect x="280" y="150" width="310" height="217" rx="22" fill="#fff"/><text class="number-word" x="435.0" y="293.5" font-size="100">8 min</text><use href="#green-check" x="510" y="290" width="110" height="110"/></g><g class="nice-part"><rect x="280" y="150" width="310" height="217" rx="22" fill="#fff"/><text class="number-word" x="435.0" y="293.5" font-size="100">9,999</text><use href="#pink-hat" x="360" y="24" width="150" height="142"/></g>
+    </svg>
+    <div class="switch">
+      <button data-side="useful" aria-pressed="false">Useful</button>
+      <button data-side="nice" aria-pressed="false">Just nice</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>Goal: shorter lines. Best&nbsp;KPI?</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <g class="paint-blue"><use href="#duck" x="-6" y="212" width="160" height="157.3"/></g><g class="paint-pink"><use href="#duck" x="82" y="212" width="160" height="157.3"/></g><g class="paint-green"><use href="#duck" x="170" y="212" width="160" height="157.3"/></g><use href="#duck" x="256" y="212" width="160" height="157.3"/><g class="flying-thing"><rect x="100" y="40" width="200" height="140" rx="22" fill="#fff"/><text class="number-word" x="200.0" y="132.4" font-size="64">3 min</text><use href="#green-check" x="262" y="136" width="72" height="72"/></g>
+    </svg>
+    <div class="answers">
+      <button id="right-answer">Waiting time</button>
+      <button id="wrong-answer">Number of chairs</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 0 400 400" role="img" aria-label="A happy duck with a number and a goal flag">
+      <circle cx="200" cy="200" r="198"/>
+      <use href="#flag" x="214" y="44" width="140" height="140"/><text class="number-word" x="284" y="92" font-size="34" fill="#fff">100</text><g class="happy-duck"><use href="#duck" x="48" y="146" width="226" height="222.2"/></g><text class="number-word" x="136" y="140" font-size="84" fill="#ffcf5c">87</text>
+    </svg>
+    <h2>KPI = a number that shows&nbsp;progress</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../dashboard/index.html">Next: What is a&nbsp;dashboard?</a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>KPI is short for key performance indicator. The numbers here are made up.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>

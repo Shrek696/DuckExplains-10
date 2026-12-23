@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck, the charts, the ice cream and the sun
+  3. Home button   the way back to the start page
+  4. Card 1        WOW! Look at the difference!
+  5. Card 2        Check where the chart starts
+  6. Card 3        What else should you check?
+  7. Card 4        Both go up in summer
+  8. Card 5        Does ice cream cause sunburn?
+  9. Card 6        Charts can trick you. Look twice.
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change "Start at zero" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Can a chart trick you? Learn to look twice in about 30 seconds.">
+  <meta name="theme-color" content="#000000">
+  <title>Can a chart trick you?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="line-chart" viewBox="0 0 100 100">
+      <rect x="4" y="8" width="92" height="84" rx="10" fill="#fff"/>
+      <path d="M17 20V80H85" fill="none" stroke="#b9bcc4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M27 68L43 54L56 60L78 28" fill="none" stroke="#ff4438" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="magnifier" viewBox="0 0 100 100">
+      <path d="M64 64L90 90" stroke="#ff8a1f" stroke-width="15" stroke-linecap="round"/>
+      <circle cx="40" cy="40" r="31" fill="#3fd8ff" fill-opacity=".25" stroke="#fff" stroke-width="10"/>
+      <path d="M24 38C25 30 31 24 38 23" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+    <symbol id="ice-cream" viewBox="0 0 100 100">
+      <path d="M26 48H74L50 97Z" fill="#cf8a48"/>
+      <path d="M36 50L57 82M64 50L43 82" stroke="#000" stroke-width="4" opacity=".17"/>
+      <path d="M20 44C16 18 32 4 50 4C68 4 84 18 80 44Q79 54 70 53Q64 52 62 48Q58 62 50 62Q42 62 40 50Q36 54 30 53Q21 53 20 44Z" fill="#ff9fd0"/>
+      <path d="M32 28C35 20 41 15 48 14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+    <symbol id="sun" viewBox="0 0 100 100">
+      <path d="M50 5V16M50 84V95M5 50H16M84 50H95M18 18L26 26M74 74L82 82M82 18L74 26M26 74L18 82" stroke="#ffd91a" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="50" cy="50" r="27" fill="#ffd91a"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: can a chart trick you?">
+
+  <section id="card-1" class="box-closed">
+    <h1>WOW! Look at the&nbsp;difference!</h1>
+    <button id="chart-button" class="scene-button" aria-label="Tap the bar chart">
+      <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+        <g class="trick-chart">
+        <path d="M66 74V330H262" fill="none" stroke="#b9bcc4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="low-bar" x="84" y="91.3" width="72" height="235.2" fill="#3fd8ff"/>
+        <rect x="174" y="86.5" width="72" height="240" fill="#ff8f8f"/>
+        <g class="low-word"><text class="number-word" x="120" y="82" font-size="40" fill="#fff">98</text></g><text class="number-word" x="210" y="76" font-size="40" fill="#fff">100</text>
+        <g class="tricky-word"><text class="number-word" x="36" y="342" font-size="36" fill="#ffcf5c">97</text></g><g class="honest-word"><text class="number-word" x="36" y="342" font-size="36" fill="#ffcf5c">0</text></g>
+      </g><g class="hopper"><use href="#duck" x="262" y="226" width="150" height="147.5"/></g>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap it</p>
+  </section>
+
+  <section id="card-2" data-start="97">
+    <h2>Check where the chart&nbsp;starts</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <g class="trick-chart">
+        <path d="M66 74V330H262" fill="none" stroke="#b9bcc4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="low-bar" x="84" y="91.3" width="72" height="235.2" fill="#3fd8ff"/>
+        <rect x="174" y="86.5" width="72" height="240" fill="#ff8f8f"/>
+        <g class="low-word"><text class="number-word" x="120" y="82" font-size="40" fill="#fff">98</text></g><text class="number-word" x="210" y="76" font-size="40" fill="#fff">100</text>
+        <g class="tricky-word"><text class="number-word" x="36" y="342" font-size="36" fill="#ffcf5c">97</text></g><g class="honest-word"><text class="number-word" x="36" y="342" font-size="36" fill="#ffcf5c">0</text></g>
+      </g><use href="#duck" x="262" y="226" width="150" height="147.5"/>
+    </svg>
+    <button id="start-switch">Start at zero</button>
+    <p aria-live="polite">It starts at 97</p>
+  </section>
+
+  <section id="card-3">
+    <h2>What else should you&nbsp;check?</h2>
+    <div class="big-paper">
+      <strong>Chart</strong>
+      <button class="paper-line"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#24262d"/><use href="#duck" x="14" y="16" width="72" height="70.8"/></svg><b>Who made it?</b></button>
+      <button class="paper-line"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#24262d"/><use href="#magnifier" x="14" y="14" width="72" height="72"/></svg><b>What is missing?</b></button>
+      <button class="paper-line"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#24262d"/><g class="paint-blue"><use href="#duck" x="4" y="36" width="46" height="45.2"/></g><g class="paint-pink"><use href="#duck" x="27" y="36" width="46" height="45.2"/></g><g class="paint-green"><use href="#duck" x="50" y="36" width="46" height="45.2"/></g></svg><b>How many people?</b></button>
+    </div>
+    <p aria-live="polite">Tap the lines</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Both go up in&nbsp;summer</h2>
+    <svg class="scene" viewBox="10 20 620 386" aria-hidden="true">
+      <g class="start-part"><use href="#sun" x="330" y="60" width="270" height="270"/><use href="#duck" x="40" y="196" width="204" height="200.6"/></g><g class="ice-part"><use href="#duck" x="20" y="206" width="190" height="186.8"/><use href="#ice-cream" x="150" y="60" width="190" height="190"/><use href="#line-chart" x="340" y="110" width="280" height="280"/></g><g class="burn-part"><g class="paint-red"><use href="#duck" x="20" y="206" width="190" height="186.8"/></g><use href="#sun" x="150" y="30" width="180" height="180"/><use href="#line-chart" x="340" y="110" width="280" height="280"/></g>
+    </svg>
+    <div class="switch">
+      <button data-side="ice" aria-pressed="false">Ice cream</button>
+      <button data-side="burn" aria-pressed="false">Sunburn</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>Does ice cream cause&nbsp;sunburn?</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <use href="#ice-cream" x="6" y="186" width="190" height="190"/><g class="paint-red"><use href="#duck" x="196" y="196" width="190" height="186.8"/></g><g class="flying-thing"><use href="#sun" x="118" y="16" width="170" height="170"/></g>
+    </svg>
+    <div class="answers side-by-side">
+      <button id="right-answer">No</button>
+      <button id="wrong-answer">Yes</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 0 400 400" role="img" aria-label="A happy duck next to a chart with two almost equal bars">
+      <circle cx="200" cy="200" r="198"/>
+      <path d="M222 60V214H362" fill="none" stroke="#b9bcc4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="238" y="73.8" width="48" height="137.2" fill="#3fd8ff"/><rect x="300" y="71" width="48" height="140" fill="#ff8f8f"/><g class="happy-duck"><use href="#duck" x="44" y="160" width="216" height="212.4"/></g>
+    </svg>
+    <h2>Charts can trick you. Look&nbsp;twice.</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../index.html">All lessons</a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>The numbers here are made up.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
