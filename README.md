@@ -93,6 +93,7 @@ In any modern browser. Nothing to download.
   frontend, backend and databases
 - [Part 8](https://shrek696.github.io/DuckExplains-8/): AI words
 - [Part 9](https://shrek696.github.io/DuckExplains-9/): online safety
+- [Part 11](https://shrek696.github.io/DuckExplains-11/): programming basics
 
 ---
 
