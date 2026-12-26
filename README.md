@@ -95,6 +95,7 @@ In any modern browser. Nothing to download.
 - [Part 9](https://shrek696.github.io/DuckExplains-9/): online safety
 - [Part 11](https://shrek696.github.io/DuckExplains-11/): programming basics
 - [Part 12](https://shrek696.github.io/DuckExplains-12/): more programming basics
+- [Part 13](https://shrek696.github.io/DuckExplains-13/): how code works
 
 ---
 
